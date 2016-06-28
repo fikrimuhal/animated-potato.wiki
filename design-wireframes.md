@@ -1,1 +1,2 @@
-![](http://www.fikrimuhal.com/wp-content/uploads/2014/11/fikrimuhal-logo_large.png)-
+[[https://github.com/fikrimuhal/animated-potato/blob/master/01-01.png|alt=octocat]]
+
