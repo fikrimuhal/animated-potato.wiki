@@ -1,1 +1,1 @@
-![](http://www.fikrimuhal.com/wp-content/uploads/2014/11/fikrimuhal-logo_large.png)
+-
