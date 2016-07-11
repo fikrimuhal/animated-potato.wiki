@@ -1,4 +1,4 @@
-[[https://github.com/fikrimuhal/animated-potato/tree/master/design/01-01.png|alt=octocat]]
+[[https://github.com/fikrimuhal/animated-potato/blob/master/design/01-01.png|alt=octocat]]
 [[https://github.com/fikrimuhal/animated-potato/blob/master/design/01-02.png|alt=octocat]]
 [[https://github.com/fikrimuhal/animated-potato/blob/master/design/01-03.png|alt=octocat]]
 [[https://github.com/fikrimuhal/animated-potato/blob/master/design/02-01.png|alt=octocat]]
